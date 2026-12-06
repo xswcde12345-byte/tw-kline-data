@@ -1,0 +1,63 @@
+name: Daily K-line update
+
+# 台股與台指期收盤後自動增量更新（台北時間 = UTC + 8）
+# 1. 週一至週五 台北 14:15（台股 13:30、台指期日盤 13:45 收盤後）
+# 2. 週二至週六 台北 05:30（台指期夜盤 05:00 收盤後，確保隔天開盤前夜盤資料齊全）
+on:
+  schedule:
+    - cron: "15 6 * * 1-5"
+    - cron: "30 21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kline-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Update Shioaji K-lines (TXFR1 / MXFR1 / TMFR1 / TSE001 / 0050 / 2330)
+        continue-on-error: true
+        env:
+          SHIOAJI_API_KEY: ${{ secrets.SHIOAJI_API_KEY }}
+          SHIOAJI_SECRET_KEY: ${{ secrets.SHIOAJI_SECRET_KEY }}
+        run: python scripts/update_shioaji.py --days 21
+
+      - name: Update free sources (FinMind futures daily + Yahoo Finance)
+        continue-on-error: true
+        run: python scripts/update_free.py
+
+      - name: Rebuild manifest
+        run: python scripts/build_manifest.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No K-line changes (holiday or already up to date)."
+          else
+            NOW=$(TZ=Asia/Taipei date +"%Y-%m-%d %H:%M")
+            git commit -m "chore: update TW K-lines (${NOW} CST)"
+            git pull --rebase -X theirs origin main
+            git push
+          fi
