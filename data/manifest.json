@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:00:18+08:00",
+  "updated_at": "2026-12-10T06:34:26+08:00",
   "count": 90,
   "files": {
     "data/free/0050/0050_15m.csv.gz": {
@@ -12,7 +12,7 @@
       "rows": 4390,
       "first": "2009-01-02",
       "last": "2026-12-09",
-      "bytes": 72523
+      "bytes": 72521
     },
     "data/free/0050/0050_1m.csv.gz": {
       "rows": 6079,
@@ -60,7 +60,7 @@
       "rows": 6696,
       "first": "2000-01-04",
       "last": "2026-12-09",
-      "bytes": 105871
+      "bytes": 105870
     },
     "data/free/2330/2330_1m.csv.gz": {
       "rows": 6100,
@@ -105,10 +105,10 @@
       "bytes": 122678
     },
     "data/free/MTX_FinMind/MTX_night_1d.csv.gz": {
-      "rows": 2330,
+      "rows": 2331,
       "first": "2017-05-16",
-      "last": "2026-12-09",
-      "bytes": 40407
+      "last": "2026-12-10",
+      "bytes": 40425
     },
     "data/free/TMF_FinMind/TMF_day_1d.csv.gz": {
       "rows": 576,
@@ -117,10 +117,10 @@
       "bytes": 12786
     },
     "data/free/TMF_FinMind/TMF_night_1d.csv.gz": {
-      "rows": 575,
+      "rows": 576,
       "first": "2024-07-30",
-      "last": "2026-12-09",
-      "bytes": 10771
+      "last": "2026-12-10",
+      "bytes": 10791
     },
     "data/free/TWII/TWII_15m.csv.gz": {
       "rows": 1193,
@@ -177,10 +177,10 @@
       "bytes": 131737
     },
     "data/free/TX_FinMind/TX_night_1d.csv.gz": {
-      "rows": 2330,
+      "rows": 2331,
       "first": "2017-05-16",
-      "last": "2026-12-09",
-      "bytes": 40222
+      "last": "2026-12-10",
+      "bytes": 40242
     },
     "data/shioaji/0050/0050_15m.csv.gz": {
       "rows": 34830,
