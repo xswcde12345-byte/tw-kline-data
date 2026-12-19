@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T20:41:53+08:00",
+  "updated_at": "2026-12-19T08:48:44+08:00",
   "count": 90,
   "files": {
     "data/free/0050/0050_15m.csv.gz": {
       "rows": 1327,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 20509
+      "bytes": 20519
     },
     "data/free/0050/0050_1d.csv.gz": {
       "rows": 4397,
@@ -18,67 +18,67 @@
       "rows": 7941,
       "first": "2026-11-09 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 94575
+      "bytes": 94635
     },
     "data/free/0050/0050_2m.csv.gz": {
       "rows": 5852,
       "first": "2026-10-16 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 74407
+      "bytes": 74368
     },
     "data/free/0050/0050_30m.csv.gz": {
       "rows": 670,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 10931
+      "bytes": 10934
     },
     "data/free/0050/0050_3m.csv.gz": {
       "rows": 2682,
       "first": "2026-11-09 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 37104
+      "bytes": 37109
     },
     "data/free/0050/0050_5m.csv.gz": {
       "rows": 3890,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 52249
+      "bytes": 52175
     },
     "data/free/0050/0050_60m.csv.gz": {
       "rows": 3698,
       "first": "2023-11-27 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 58254
+      "bytes": 58215
     },
     "data/free/2330/2330_15m.csv.gz": {
       "rows": 1327,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 14512
+      "bytes": 14509
     },
     "data/free/2330/2330_1d.csv.gz": {
       "rows": 6703,
       "first": "2000-01-04",
       "last": "2026-12-18",
-      "bytes": 105979
+      "bytes": 105976
     },
     "data/free/2330/2330_1m.csv.gz": {
       "rows": 7964,
       "first": "2026-11-09 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 66411
+      "bytes": 66410
     },
     "data/free/2330/2330_2m.csv.gz": {
       "rows": 5865,
       "first": "2026-10-16 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 51925
+      "bytes": 51921
     },
     "data/free/2330/2330_30m.csv.gz": {
       "rows": 670,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 7908
+      "bytes": 7911
     },
     "data/free/2330/2330_3m.csv.gz": {
       "rows": 2682,
@@ -90,13 +90,13 @@
       "rows": 3887,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 36353
+      "bytes": 36328
     },
     "data/free/2330/2330_60m.csv.gz": {
       "rows": 3722,
       "first": "2023-11-27 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 42622
+      "bytes": 42594
     },
     "data/free/MTX_FinMind/MTX_day_1d.csv.gz": {
       "rows": 6329,
@@ -138,19 +138,19 @@
       "rows": 8113,
       "first": "2026-11-09 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 139940
+      "bytes": 139941
     },
     "data/free/TWII/TWII_2m.csv.gz": {
       "rows": 5953,
       "first": "2026-10-16 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 107581
+      "bytes": 107582
     },
     "data/free/TWII/TWII_30m.csv.gz": {
       "rows": 670,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 13760
+      "bytes": 13762
     },
     "data/free/TWII/TWII_3m.csv.gz": {
       "rows": 2712,
@@ -162,13 +162,13 @@
       "rows": 3955,
       "first": "2026-09-02 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 74172
+      "bytes": 74178
     },
     "data/free/TWII/TWII_60m.csv.gz": {
       "rows": 3711,
       "first": "2023-11-27 09:00:00",
       "last": "2026-12-18 13:30:00",
-      "bytes": 73666
+      "bytes": 73667
     },
     "data/free/TX_FinMind/TX_day_1d.csv.gz": {
       "rows": 6661,
@@ -267,40 +267,40 @@
       "bytes": 99368
     },
     "data/shioaji/MXFR1/MXFR1_15m.csv.gz": {
-      "rows": 125623,
+      "rows": 125656,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 1646503
+      "last": "2026-12-19 04:45:00",
+      "bytes": 1647019
     },
     "data/shioaji/MXFR1/MXFR1_1m.csv.gz": {
-      "rows": 1882084,
+      "rows": 1882585,
       "first": "2020-03-02 08:46:00",
-      "last": "2026-12-18 20:39:00",
-      "bytes": 18826711
+      "last": "2026-12-19 05:00:00",
+      "bytes": 18832768
     },
     "data/shioaji/MXFR1/MXFR1_30m.csv.gz": {
-      "rows": 62831,
+      "rows": 62847,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 877260
+      "last": "2026-12-19 04:30:00",
+      "bytes": 877509
     },
     "data/shioaji/MXFR1/MXFR1_3m.csv.gz": {
-      "rows": 627903,
+      "rows": 628070,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:36:00",
-      "bytes": 7144993
+      "last": "2026-12-19 04:57:00",
+      "bytes": 7147208
     },
     "data/shioaji/MXFR1/MXFR1_5m.csv.gz": {
-      "rows": 376781,
+      "rows": 376881,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:35:00",
-      "bytes": 4448096
+      "last": "2026-12-19 04:55:00",
+      "bytes": 4449493
     },
     "data/shioaji/MXFR1/MXFR1_60m.csv.gz": {
-      "rows": 31430,
+      "rows": 31438,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:00:00",
-      "bytes": 461923
+      "last": "2026-12-19 04:00:00",
+      "bytes": 462047
     },
     "data/shioaji/MXFR1/MXFR1_day_15m.csv.gz": {
       "rows": 33145,
@@ -345,40 +345,40 @@
       "bytes": 130629
     },
     "data/shioaji/TMFR1/TMFR1_15m.csv.gz": {
-      "rows": 44365,
+      "rows": 44398,
       "first": "2024-07-29 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 619493
+      "last": "2026-12-19 04:45:00",
+      "bytes": 620004
     },
     "data/shioaji/TMFR1/TMFR1_1m.csv.gz": {
-      "rows": 662427,
+      "rows": 662926,
       "first": "2024-07-29 08:46:00",
-      "last": "2026-12-18 20:41:00",
-      "bytes": 7277194
+      "last": "2026-12-19 05:00:00",
+      "bytes": 7283355
     },
     "data/shioaji/TMFR1/TMFR1_30m.csv.gz": {
-      "rows": 22257,
+      "rows": 22273,
       "first": "2024-07-29 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 327750
+      "last": "2026-12-19 04:30:00",
+      "bytes": 328003
     },
     "data/shioaji/TMFR1/TMFR1_3m.csv.gz": {
-      "rows": 221219,
+      "rows": 221385,
       "first": "2024-07-29 08:45:00",
-      "last": "2026-12-18 20:39:00",
-      "bytes": 2722766
+      "last": "2026-12-19 04:57:00",
+      "bytes": 2725019
     },
     "data/shioaji/TMFR1/TMFR1_5m.csv.gz": {
-      "rows": 132801,
+      "rows": 132900,
       "first": "2024-07-29 08:45:00",
-      "last": "2026-12-18 20:40:00",
-      "bytes": 1689817
+      "last": "2026-12-19 04:55:00",
+      "bytes": 1691210
     },
     "data/shioaji/TMFR1/TMFR1_60m.csv.gz": {
-      "rows": 11201,
+      "rows": 11209,
       "first": "2024-07-29 08:45:00",
-      "last": "2026-12-18 20:00:00",
-      "bytes": 172315
+      "last": "2026-12-19 04:00:00",
+      "bytes": 172445
     },
     "data/shioaji/TMFR1/TMFR1_day_15m.csv.gz": {
       "rows": 11647,
@@ -465,40 +465,40 @@
       "bytes": 207059
     },
     "data/shioaji/TXFR1/TXFR1_15m.csv.gz": {
-      "rows": 125731,
+      "rows": 125764,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 1620817
+      "last": "2026-12-19 04:45:00",
+      "bytes": 1621306
     },
     "data/shioaji/TXFR1/TXFR1_1m.csv.gz": {
-      "rows": 1872693,
+      "rows": 1873195,
       "first": "2020-03-02 08:46:00",
-      "last": "2026-12-18 20:38:00",
-      "bytes": 18194592
+      "last": "2026-12-19 05:00:00",
+      "bytes": 18200352
     },
     "data/shioaji/TXFR1/TXFR1_30m.csv.gz": {
-      "rows": 62883,
+      "rows": 62899,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:30:00",
-      "bytes": 864925
+      "last": "2026-12-19 04:30:00",
+      "bytes": 865171
     },
     "data/shioaji/TXFR1/TXFR1_3m.csv.gz": {
-      "rows": 628257,
+      "rows": 628424,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:36:00",
-      "bytes": 7001893
+      "last": "2026-12-19 04:57:00",
+      "bytes": 7004083
     },
     "data/shioaji/TXFR1/TXFR1_5m.csv.gz": {
-      "rows": 377082,
+      "rows": 377182,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:35:00",
-      "bytes": 4366370
+      "last": "2026-12-19 04:55:00",
+      "bytes": 4367732
     },
     "data/shioaji/TXFR1/TXFR1_60m.csv.gz": {
-      "rows": 31455,
+      "rows": 31463,
       "first": "2020-03-02 08:45:00",
-      "last": "2026-12-18 20:00:00",
-      "bytes": 455769
+      "last": "2026-12-19 04:00:00",
+      "bytes": 455898
     },
     "data/shioaji/TXFR1/TXFR1_day_15m.csv.gz": {
       "rows": 33147,
