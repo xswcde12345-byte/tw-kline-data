@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:33:28+08:00",
+  "updated_at": "2026-12-25T14:44:19+08:00",
   "count": 90,
   "files": {
     "data/free/0050/0050_15m.csv.gz": {
@@ -132,7 +132,7 @@
       "rows": 7225,
       "first": "1997-07-02",
       "last": "2026-12-24",
-      "bytes": 154858
+      "bytes": 154859
     },
     "data/free/TWII/TWII_1m.csv.gz": {
       "rows": 9200,
